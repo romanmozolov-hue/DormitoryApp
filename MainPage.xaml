@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DormitoryApp.MainPage"
+             Title="Гуртожиток">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+
+            <Label Text="Лабораторна робота №2. Гуртожиток: обробка XML"
+                   FontSize="22" FontAttributes="Bold" />
+
+            <!-- Сховище та файли -->
+            <Frame Padding="12">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Файли" FontAttributes="Bold" />
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="10">
+                        <Label Text="Сховище:" VerticalOptions="Center" />
+                        <Picker x:Name="StoragePicker" Grid.Column="1" SelectedIndex="0" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                        <Label x:Name="XmlPathLabel" VerticalOptions="Center" LineBreakMode="MiddleTruncation" />
+                        <Button Grid.Column="1" Text="Вибрати XML…" Clicked="OnPickXmlClicked" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                        <Label x:Name="XslPathLabel" VerticalOptions="Center" LineBreakMode="MiddleTruncation" />
+                        <Button Grid.Column="1" Text="Вибрати XSL…" Clicked="OnPickXslClicked" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Параметри пошуку -->
+            <Frame Padding="12">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Параметри пошуку" FontAttributes="Bold" />
+
+                    <Grid ColumnDefinitions="140,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto"
+                          ColumnSpacing="10" RowSpacing="8">
+                        <Label Text="Спосіб аналізу:" VerticalOptions="Center" />
+                        <Picker x:Name="StrategyPicker" Grid.Column="1" SelectedIndex="0" />
+
+                        <Label Text="ПІБ (частина):" Grid.Row="1" VerticalOptions="Center" />
+                        <Entry x:Name="NameEntry" Grid.Row="1" Grid.Column="1"
+                               Placeholder="Наприклад: Коваленко" />
+
+                        <Label Text="Факультет:" Grid.Row="2" VerticalOptions="Center" />
+                        <Picker x:Name="FacultyPicker" Grid.Row="2" Grid.Column="1" />
+
+                        <Label Text="Кафедра:" Grid.Row="3" VerticalOptions="Center" />
+                        <Picker x:Name="DepartmentPicker" Grid.Row="3" Grid.Column="1" />
+
+                        <Label Text="Курс:" Grid.Row="4" VerticalOptions="Center" />
+                        <Picker x:Name="CoursePicker" Grid.Row="4" Grid.Column="1" />
+
+                        <Label Text="Гуртожиток №:" Grid.Row="5" VerticalOptions="Center" />
+                        <Picker x:Name="HostelPicker" Grid.Row="5" Grid.Column="1" />
+
+                        <Label Text="Дата заселення:" Grid.Row="6" VerticalOptions="Center" />
+                        <HorizontalStackLayout Grid.Row="6" Grid.Column="1" Spacing="10">
+                            <CheckBox x:Name="UseDatesCheck" VerticalOptions="Center" />
+                            <Label Text="з" VerticalOptions="Center" />
+                            <DatePicker x:Name="DateFromPicker" />
+                            <Label Text="по" VerticalOptions="Center" />
+                            <DatePicker x:Name="DateToPicker" />
+                        </HorizontalStackLayout>
+                    </Grid>
+
+                    <FlexLayout Wrap="Wrap" JustifyContent="Start">
+                        <Button Text="Знайти" Clicked="OnSearchClicked" Margin="0,0,8,8" />
+                        <Button Text="Конвертувати в HTML"
+                                Clicked="OnTransformOpenDriveClicked" Margin="0,0,8,8" />
+                        <Button Text="Зберегти HTML…" Clicked="OnSaveHtmlClicked" Margin="0,0,8,8" />
+                        <Button Text="Зберегти XML…" Clicked="OnSaveXmlClicked" Margin="0,0,8,8" />
+                        <Button Text="Clear" Clicked="OnClearClicked" Margin="0,0,8,8" BackgroundColor="#777777" />
+                        <Button Text="Вихід" Clicked="OnExitClicked" Margin="0,0,8,8" BackgroundColor="#B03A2E" />
+                    </FlexLayout>
+
+                    <HorizontalStackLayout Spacing="10">
+                        <Label Text="Ім'я файлу результату:" VerticalOptions="Center" />
+                        <Entry x:Name="FileNameEntry" Text="result" WidthRequest="220" />
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Поле виводу -->
+            <Label Text="Згенерований запит:" FontAttributes="Bold" />
+            <Label x:Name="QueryLabel" FontFamily="Consolas" FontSize="12" />
+
+            <Label Text="Результат:" FontAttributes="Bold" />
+            <Editor x:Name="OutputEditor" IsReadOnly="True" HeightRequest="260" FontFamily="Consolas" />
+
+            <Label x:Name="StatusLabel" TextColor="#2B579A" />
+
+            <Label Text="Протокол подій:" FontAttributes="Bold" />
+            <Editor x:Name="LogEditor" IsReadOnly="True" HeightRequest="140" FontFamily="Consolas" FontSize="12" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

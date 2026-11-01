@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dormitory name="Студентське містечко КПІ">
+  <student id="S001">
+    <fullName>Коваленко Андрій Петрович</fullName>
+    <faculty>Факультет інформатики та обчислювальної техніки</faculty>
+    <department>Кафедра інформатики та програмної інженерії</department>
+    <course>1</course>
+    <residence>
+      <hostel>1</hostel>
+      <room>101</room>
+      <checkIn>2025-09-01</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S002" scholarship="академічна">
+    <fullName>Шевченко Оксана Іванівна</fullName>
+    <faculty>Факультет інформатики та обчислювальної техніки</faculty>
+    <department>Кафедра обчислювальної техніки</department>
+    <course>2</course>
+    <residence>
+      <hostel>1</hostel>
+      <room>215</room>
+      <checkIn>2024-09-01</checkIn>
+      <checkOut>2025-06-30</checkOut>
+    </residence>
+    <residence>
+      <hostel>2</hostel>
+      <room>312</room>
+      <checkIn>2025-09-01</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S003" scholarship="соціальна" benefit="сирота">
+    <fullName>Мельник Дмитро Олегович</fullName>
+    <faculty>Факультет прикладної математики</faculty>
+    <department>Кафедра системного програмування і спеціалізованих комп'ютерних систем</department>
+    <course>3</course>
+    <residence>
+      <hostel>3</hostel>
+      <room>410</room>
+      <checkIn>2023-09-01</checkIn>
+      <checkOut>2024-06-30</checkOut>
+    </residence>
+    <residence>
+      <hostel>3</hostel>
+      <room>411</room>
+      <checkIn>2024-09-01</checkIn>
+      <checkOut>2025-06-30</checkOut>
+    </residence>
+    <residence>
+      <hostel>3</hostel>
+      <room>411</room>
+      <checkIn>2025-09-01</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S004" benefit="учасник бойових дій">
+    <fullName>Бондаренко Марія Сергіївна</fullName>
+    <faculty>Факультет прикладної математики</faculty>
+    <department>Кафедра прикладної математики</department>
+    <course>4</course>
+    <residence>
+      <hostel>2</hostel>
+      <room>118</room>
+      <checkIn>2025-02-10</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S005" scholarship="академічна" benefit="чорнобильська категорія" headman="так">
+    <fullName>Ткаченко Олександр Васильович</fullName>
+    <faculty>Інженерно-фізичний факультет</faculty>
+    <department>Кафедра атомних електричних станцій</department>
+    <course>2</course>
+    <residence>
+      <hostel>4</hostel>
+      <room>507</room>
+      <checkIn>2024-09-01</checkIn>
+      <checkOut>2025-06-30</checkOut>
+    </residence>
+    <residence>
+      <hostel>4</hostel>
+      <room>507</room>
+      <checkIn>2025-09-01</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S006">
+    <fullName>Кравченко Ірина Миколаївна</fullName>
+    <faculty>Інженерно-фізичний факультет</faculty>
+    <department>Кафедра теоретичної фізики</department>
+    <course>1</course>
+    <residence>
+      <hostel>4</hostel>
+      <room>203</room>
+      <checkIn>2025-09-03</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S007" scholarship="академічна">
+    <fullName>Олійник Богдан Ігорович</fullName>
+    <faculty>Факультет електроніки</faculty>
+    <department>Кафедра мікроелектроніки</department>
+    <course>3</course>
+    <residence>
+      <hostel>5</hostel>
+      <room>322</room>
+      <checkIn>2023-09-01</checkIn>
+      <checkOut>2024-06-30</checkOut>
+    </residence>
+    <residence>
+      <hostel>5</hostel>
+      <room>325</room>
+      <checkIn>2024-09-01</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S008" scholarship="соціальна" benefit="особа з інвалідністю">
+    <fullName>Лисенко Наталія Андріївна</fullName>
+    <faculty>Факультет електроніки</faculty>
+    <department>Кафедра промислової електроніки</department>
+    <course>2</course>
+    <residence>
+      <hostel>5</hostel>
+      <room>105</room>
+      <checkIn>2024-09-01</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S009">
+    <fullName>Мар'яненко Тарас Юрійович</fullName>
+    <faculty>Факультет інформатики та обчислювальної техніки</faculty>
+    <department>Кафедра інформатики та програмної інженерії</department>
+    <course>4</course>
+    <residence>
+      <hostel>1</hostel>
+      <room>330</room>
+      <checkIn>2022-09-01</checkIn>
+      <checkOut>2023-06-30</checkOut>
+    </residence>
+    <residence>
+      <hostel>1</hostel>
+      <room>332</room>
+      <checkIn>2025-09-01</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S010" scholarship="академічна" headman="так">
+    <fullName>Гриценко Вікторія Романівна</fullName>
+    <faculty>Факультет прикладної математики</faculty>
+    <department>Кафедра прикладної математики</department>
+    <course>3</course>
+    <residence>
+      <hostel>2</hostel>
+      <room>240</room>
+      <checkIn>2024-09-01</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S011" benefit="сирота" scholarship="соціальна">
+    <fullName>Савченко Євген Анатолійович</fullName>
+    <faculty>Факультет інформатики та обчислювальної техніки</faculty>
+    <department>Кафедра обчислювальної техніки</department>
+    <course>1</course>
+    <residence>
+      <hostel>3</hostel>
+      <room>118</room>
+      <checkIn>2025-09-01</checkIn>
+      <checkOut>2026-06-30</checkOut>
+    </residence>
+  </student>
+
+  <student id="S012">
+    <fullName>Руденко Софія Павлівна</fullName>
+    <faculty>Інженерно-фізичний факультет</faculty>
+    <department>Кафедра атомних електричних станцій</department>
+    <course>3</course>
+    <residence>
+      <hostel>4</hostel>
+      <room>610</room>
+      <checkIn>2023-09-01</checkIn>
+      <checkOut>2025-06-30</checkOut>
+    </residence>
+  </student>
+</dormitory>
